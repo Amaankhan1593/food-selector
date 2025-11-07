@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Food Selector</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Meal Generator</h1>
+        <div class="flex">
+            <!-- Search form-->
+            <form class="flex" id="submit">
+                <input type="text" id="search" placeholder="Search" />
+                <button class="search-btn" type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+            <!-- Random meal generator btn-->
+            <button class="generate-btn" id="generate">
+                <i class="fas fa-random"></i>
+            </button>
+        </div>
+
+        <!-- heading for the search results -->
+        <div id="results-heading"></div>
+
+        <!-- div to contain the meals returned from api -->
+        <div class="meals" id="meals"></div>
+          
+        <!-- details 0f selected meals -->
+        <div id="selected-meal"></div>
+                
+    </div>
+    
+     <script src="script.js"></script>
+</body>
+</html>
